@@ -1,0 +1,7 @@
+{
+  "name": "Micro Mart - Biotech Marketplace",
+  "description": "A premium B2B marketplace for biotechnology laboratory equipment, reagents, and scientific services with integrated AI-powered research assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

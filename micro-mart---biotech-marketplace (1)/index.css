@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0a0a0a] text-slate-200;
+  }
+}
+
+.glass-dark {
+  background: rgba(15, 15, 15, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-cyan {
+  text-shadow: 0 0 15px rgba(0, 242, 255, 0.5);
+}
+
+.glow-lime {
+  text-shadow: 0 0 15px rgba(173, 255, 47, 0.5);
+}
+
+.border-glow-cyan {
+  box-shadow: 0 0 10px rgba(0, 242, 255, 0.2);
+  border: 1px solid rgba(0, 242, 255, 0.3);
+}
+
+.border-glow-lime {
+  box-shadow: 0 0 10px rgba(173, 255, 47, 0.2);
+  border: 1px solid rgba(173, 255, 47, 0.3);
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); opacity: 0.9; filter: blur(0px); }
+  50% { transform: scale(1.05); opacity: 1; filter: blur(2px); }
+}
+
+.animate-breathe {
+  animation: breathe 8s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px rgba(0, 242, 255, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(0, 242, 255, 0.6); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s infinite;
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d2d2d;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00f2ff;
+}

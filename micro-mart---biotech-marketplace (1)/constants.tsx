@@ -1,0 +1,182 @@
+
+import { Product, Category } from './types';
+
+export const CATEGORIES: Category[] = [
+  { id: 'genomics', name: 'Genomics', icon: '🧬' },
+  { id: 'proteomics', name: 'Proteomics', icon: '🧪' },
+  { id: 'reagents', name: 'Reagents', icon: '💧' },
+  { id: 'biomaterials', name: 'Biomaterials', icon: '🏗️' },
+  { id: 'equipment', name: 'Equipment', icon: '⚙️' },
+];
+
+export const MOCK_PRODUCTS: Product[] = [
+  {
+    id: 'p1',
+    name: 'Protein Isolate 9X',
+    brand: 'NanoFlow',
+    category: 'proteomics',
+    price: 850.00,
+    description: 'Premium bio-engineered protein extract for molecular studies. Optimized for structural analysis and enzymatic assays.',
+    image: 'https://images.unsplash.com/photo-1583912267550-d44d7a125820?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Purity': '>99.9%', 'Concentration': '50mg/ml', 'Storage': '-80°C' },
+    stock: 15,
+    rating: 4.9,
+    synthesisDate: 'March 2024'
+  },
+  {
+    id: 'p2',
+    name: 'Acetobacter Acetine Strain',
+    brand: 'GeneSmith',
+    category: 'reagents',
+    price: 320.00,
+    description: 'Highly efficient microbial strain for advanced fermentation and probiotic research. Exceptional organic acid production profile.',
+    image: 'https://images.unsplash.com/photo-1581093806997-124204d9fa9d?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Strain': 'AA-42-X', 'Activity': 'High', 'Storage': '4°C' },
+    stock: 28,
+    rating: 4.7,
+    synthesisDate: 'January 2024'
+  },
+  {
+    id: 'p3',
+    name: 'Leather Processing Bacteria Blend',
+    brand: 'NanoFlow',
+    category: 'reagents',
+    price: 275.00,
+    description: 'Enzymatic microbial cocktail for eco-friendly leather softening. Reduces chemical load in tanning processes.',
+    image: 'https://images.unsplash.com/photo-1628160300293-3b5840db4225?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Enzymes': 'Proteases/Lipases', 'pH Optimal': '7.5', 'Storage': '4°C' },
+    stock: 42,
+    rating: 4.6,
+    synthesisDate: 'December 2023'
+  },
+  {
+    id: 'p4',
+    name: 'Yeast Culture NXT',
+    brand: 'GeneSmith',
+    category: 'reagents',
+    price: 195.00,
+    description: 'Optimized yeast variant for sustainable ethanol production and high-yield bread research.',
+    image: 'https://images.unsplash.com/photo-1582719201913-3425a83d10f7?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Strain': 'S. cerevisiae NXT', 'Tolerance': '18% Ethanol', 'Storage': 'Dry/Cool' },
+    stock: 100,
+    rating: 4.7,
+    synthesisDate: 'February 2024'
+  },
+  {
+    id: 'p5',
+    name: 'Algae Bioplast Compound',
+    brand: 'EcoSynth',
+    category: 'biomaterials',
+    price: 490.00,
+    description: 'Sustainable R&D material derived from marine biomass. Ideal for prototyping biodegradable packaging solutions.',
+    image: 'https://images.unsplash.com/photo-1527067829737-402993088e6b?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Origin': 'Spirulina/Kelp', 'Elasticity': 'Moderate', 'Degradation': '90 Days' },
+    stock: 50,
+    rating: 4.8,
+    synthesisDate: 'February 2024'
+  },
+  {
+    id: 'p6',
+    name: 'Lactic Acid Microcapsules',
+    brand: 'BioBind',
+    category: 'reagents',
+    price: 540.00,
+    description: 'Encapsulated lactic acid for controlled release in skincare formulations and laboratory testing.',
+    image: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Release Profile': 'Controlled', 'Concentration': '80%', 'Purity': 'USP Grade' },
+    stock: 20,
+    rating: 4.5,
+    synthesisDate: 'March 2024'
+  },
+  {
+    id: 'p7',
+    name: 'Nanozyme Catalyst Beads',
+    brand: 'SpinTech',
+    category: 'equipment',
+    price: 1450.00,
+    description: 'Synthetic enzyme systems anchored on polymer beads for highly efficient industrial catalysis research.',
+    image: 'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Surface Area': '250m2/g', 'Activity': 'Mimetic Peroxidase', 'Reuse': '>50 Cycles' },
+    stock: 5,
+    rating: 4.9,
+    synthesisDate: 'May 2024'
+  },
+  {
+    id: 'p8',
+    name: 'Amino Acid Cluster 21A',
+    brand: 'EcoSynth',
+    category: 'reagents',
+    price: 120.00,
+    description: 'Essential biochem set containing 21 standard amino acids in high purity for educational and lab uses.',
+    image: 'https://images.unsplash.com/photo-1530026405186-ed1f13c5b3c2?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Quantity': '21 x 5g', 'Purity': '>98.5%', 'Format': 'Powder' },
+    stock: 60,
+    rating: 4.4,
+    synthesisDate: 'April 2024'
+  },
+  {
+    id: 'p9',
+    name: 'Basil Cell Extract Biomix',
+    brand: 'TerraForm',
+    category: 'biomaterials',
+    price: 310.00,
+    description: 'Concentrated organic cell material for fragrance development and phyto-chemical research.',
+    image: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Botanical': 'Ocimum basilicum', 'Extraction': 'CO2 Supercritical', 'Storage': '4°C' },
+    stock: 18,
+    rating: 4.6,
+    synthesisDate: 'January 2024'
+  },
+  {
+    id: 'p10',
+    name: 'Synthetic Mycelium Kit',
+    brand: 'EcoSynth',
+    category: 'biomaterials',
+    price: 680.00,
+    description: 'Grow-your-own bio-architecture fungal network. Includes high-yield spores and substrate.',
+    image: 'https://images.unsplash.com/photo-1612548403247-aa2873e9422d?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Yield': '1kg/kit', 'Growth Cycle': '14 Days', 'Application': 'Insulation/Structure' },
+    stock: 25,
+    rating: 4.9,
+    synthesisDate: 'March 2024'
+  },
+  {
+    id: 'p11',
+    name: 'Spirulina Concentrate Gel',
+    brand: 'BioBind',
+    category: 'reagents',
+    price: 240.00,
+    description: 'Nutrient-dense biomass for supplements. Optimized for controlled bioreactor inoculation.',
+    image: 'https://images.unsplash.com/photo-1611077543657-64673809618e?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Protein Content': '65%', 'Form': 'Gel', 'Storage': 'Refrigerated' },
+    stock: 80,
+    rating: 4.7,
+    synthesisDate: 'April 2024'
+  },
+  {
+    id: 'p12',
+    name: 'Biosilicate Powder',
+    brand: 'NanoFlow',
+    category: 'reagents',
+    price: 890.00,
+    description: 'Lab-grade compound for bioceramic research. Optimized for tissue scaffold manufacturing.',
+    image: 'https://images.unsplash.com/photo-1599447421416-3414500d1f35?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Particle Size': '<10µm', 'Bioactivity': 'High', 'Purity': '99.99%' },
+    stock: 12,
+    rating: 4.8,
+    synthesisDate: 'February 2024'
+  },
+  {
+    id: 'p13',
+    name: 'Protozoan Research Mixture',
+    brand: 'NanoFlow',
+    category: 'reagents',
+    price: 410.00,
+    description: 'A diverse consortia of stained protozoan species (Amoeba, Paramecium) for comparative microscopic analysis and motility studies.',
+    image: 'https://images.unsplash.com/photo-1518152006812-edab29b069ac?q=80&w=600&auto=format&fit=crop',
+    specs: { 'Species': 'Stained Mix', 'Preparation': 'Research Grade', 'Viability': 'Fixed' },
+    stock: 18,
+    rating: 5.0,
+    synthesisDate: 'June 2024'
+  }
+];
